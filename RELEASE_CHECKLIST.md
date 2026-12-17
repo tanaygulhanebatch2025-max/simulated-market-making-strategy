@@ -67,7 +67,9 @@ All figures are 1,000-run mean PnL in simulated units.
 
 - [ ] Set the GitHub repository description/About website field to the live Vercel URL.
 - [x] GitHub Pages source changed to GitHub Actions.
-- [ ] GitHub Pages workflow deployment still requires final run verification.
+- [x] GitHub Pages workflow run 4 enabled successfully with Configure Pages, build, artifact upload and deploy.
+- [x] GitHub Pages workflow run 5 deployed the subpath asset fix successfully.
+- [x] GitHub Pages workflow run 6 deployed the explicit resume subpath fix successfully.
 - [x] npm audit findings resolved: the audit currently reports zero vulnerabilities.
 - [x] GitHub repository created and public: https://github.com/tanaygulhanebatch2025-max/simulated-market-making-strategy
 - [x] Main branch pushed to the public GitHub repository.
@@ -82,3 +84,5 @@ All figures are 1,000-run mean PnL in simulated units.
 Live deployment: https://simulated-market-making-strategy.vercel.app/
 
 Interactive playground: https://simulated-market-making-strategy.vercel.app/#playground
+
+GitHub Pages mirror: https://tanaygulhanebatch2025-max.github.io/simulated-market-making-strategy/
