@@ -66,7 +66,8 @@ All figures are 1,000-run mean PnL in simulated units.
 ## Outstanding before public deployment
 
 - [ ] Set the GitHub repository description/About website field to the live Vercel URL.
-- [ ] Enable GitHub Pages with GitHub Actions if GitHub Pages is selected.
+- [x] GitHub Pages source changed to GitHub Actions.
+- [ ] GitHub Pages workflow deployment still requires final run verification.
 - [x] npm audit findings resolved: the audit currently reports zero vulnerabilities.
 - [x] GitHub repository created and public: https://github.com/tanaygulhanebatch2025-max/simulated-market-making-strategy
 - [x] Main branch pushed to the public GitHub repository.
