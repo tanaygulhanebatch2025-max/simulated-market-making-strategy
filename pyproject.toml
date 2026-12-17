@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simulated-market-making"
+version = "0.1.0"
+description = "Educational market-making strategy simulator"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26", "pandas>=2.1"]
+
+[tool.setuptools.packages.find]
+include = ["market_making*"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
