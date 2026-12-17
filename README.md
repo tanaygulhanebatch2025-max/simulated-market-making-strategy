@@ -7,8 +7,8 @@ An educational market-making project with a reproducible Python simulation engin
 ## Live Project
 
 - **GitHub Repository:** [https://github.com/tanaygulhanebatch2025-max/simulated-market-making-strategy](https://github.com/tanaygulhanebatch2025-max/simulated-market-making-strategy)
-- **Live Simulation Dashboard:** Deployment pending public approval and Vercel authentication.
-- **Interactive Playground:** Deployment pending public approval and Vercel authentication.
+- **Live Simulation Dashboard:** [https://simulated-market-making-strategy.vercel.app/](https://simulated-market-making-strategy.vercel.app/)
+- **Interactive Playground:** [https://simulated-market-making-strategy.vercel.app/#playground](https://simulated-market-making-strategy.vercel.app/#playground)
 
 The live dashboard will provide direct browser-side access to all three strategies and the interactive playground; no Python server or local environment is required.
 

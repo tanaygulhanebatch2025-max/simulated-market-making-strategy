@@ -65,18 +65,19 @@ All figures are 1,000-run mean PnL in simulated units.
 
 ## Outstanding before public deployment
 
-- [ ] Initialize or verify the actual Git repository and remote.
-- [ ] Push the release commit to the intended GitHub repository.
-- [ ] Set the GitHub repository public and verify repository description/About fields.
-- [ ] Add the actual deployed HTTPS URL to README after deployment.
-- [ ] Add the actual playground URL and Live Demo link after deployment.
+- [ ] Set the GitHub repository description/About website field to the live Vercel URL.
 - [ ] Enable GitHub Pages with GitHub Actions if GitHub Pages is selected.
-- [ ] Configure a Vercel project and link the repository.
-- [ ] Obtain a deployed HTTPS URL and verify `/` and `/resume.pdf` remotely.
-- [ ] Verify all charts and JSON-driven sections on the deployed domain.
 - [x] npm audit findings resolved: the audit currently reports zero vulnerabilities.
-- [ ] Ensure repository Pages or Vercel production settings use the `frontend` directory and `dist` output.
+- [x] GitHub repository created and public: https://github.com/tanaygulhanebatch2025-max/simulated-market-making-strategy
+- [x] Main branch pushed to the public GitHub repository.
+- [x] Vercel production deployment completed.
+- [x] Live HTTPS index and resume endpoints returned HTTP 200.
+- [x] Live Results, Playground, navigation, charts and mobile layout verified in browser automation.
+- [x] Live playground parameters changed and a browser simulation was run successfully.
+- [x] Ensure repository Pages or Vercel production settings use the `frontend` directory and `dist` output.
 
 ## Deployment status
 
-No public deployment was claimed or performed because no repository remote, deployment credentials, or Vercel project were supplied. Local production preview verification succeeded on `http://127.0.0.1:4173/`.
+Live deployment: https://simulated-market-making-strategy.vercel.app/
+
+Interactive playground: https://simulated-market-making-strategy.vercel.app/#playground

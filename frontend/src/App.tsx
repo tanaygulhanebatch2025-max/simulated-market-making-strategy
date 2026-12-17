@@ -13,7 +13,7 @@ import {
 } from "recharts";
 import dashboardJson from "./data/dashboard-results.json";
 import type { ConditionSummary, DashboardData, DashboardRun, SensitivitySummary, StrategySummary } from "./data/types";
-import { GITHUB_URL, RESUME_URL } from "./data/siteLinks";
+import { GITHUB_URL, LIVE_DEMO_URL, RESUME_URL } from "./data/siteLinks";
 import {
   DEFAULT_CONFIG,
   STRATEGIES,
@@ -581,7 +581,7 @@ function App() {
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#overview">Overview</a><a href="#model">Model</a><a href="#results">Results</a><a href="#playground">Playground</a><a href="#limitations">Limitations</a>
         </nav>
-        <div className="header-links"><a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub ↗</a><a href={RESUME_URL} target="_blank" rel="noreferrer">Resume ↗</a></div>
+        <div className="header-links"><a href={LIVE_DEMO_URL} target="_blank" rel="noreferrer">Live Demo ↗</a><a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub ↗</a><a href={RESUME_URL} target="_blank" rel="noreferrer">Resume ↗</a></div>
       </header>
       <main id="top">
         <OverviewSection
@@ -597,7 +597,7 @@ function App() {
       <footer className="site-footer">
         <a className="brand footer-brand" href="#top"><span className="brand-mark">M</span><span>MARKET MAKING <b>LAB</b></span></a>
         <p>Built for learning and interview discussion. Every displayed result comes from the Python experiment dataset or browser simulation code.</p>
-        <div><a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub</a><a href={RESUME_URL} target="_blank" rel="noreferrer">Resume</a><span>SIMULATED ONLY</span></div>
+        <div><a href={LIVE_DEMO_URL} target="_blank" rel="noreferrer">Live Demo</a><a href={GITHUB_URL} target="_blank" rel="noreferrer">GitHub</a><a href={RESUME_URL} target="_blank" rel="noreferrer">Resume</a><span>SIMULATED ONLY</span></div>
       </footer>
     </div>
   );
