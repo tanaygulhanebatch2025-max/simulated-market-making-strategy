@@ -235,7 +235,13 @@ frontend/src/App.tsx
 
 ## Screenshots
 
-The [Live Project](#live-project) link and repository page provide the primary recruiter entry points. The deployed dashboard, results and playground should be used for current screenshots because these views are generated from live browser data.
+### Quantitative Results
+
+![Simulated results dashboard](docs/screenshots/results.png)
+
+### Interactive Playground
+
+![Interactive browser simulation playground](docs/screenshots/playground.png)
 
 ## Limitations
 
